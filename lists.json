@@ -21,8 +21,8 @@
      "id": 1,
      "text": "Fogo De Chao",
      "tier": "SSS",
-     "conf": 89,
-     "note": "Stellar experience. No wait time, incredible steak, never left hungry, great sides and salad bar"
+     "conf": 100,
+     "note": "Stellar experience. No wait time, incredible steak, never left hungry, great sides and salad bar. Went recently with friends, lots of tasty steak, only a couple times where we were waiting for a bit / meat wasn't the best, but still excellent salty meat. The haloumi cheese is to die for"
     },
     {
      "id": 2,
@@ -56,7 +56,7 @@
      "id": 6,
      "text": "Flemmings",
      "tier": "SSS",
-     "conf": 73,
+     "conf": 82,
      "note": "Wonderful steak, potatoes, sweet corn brulee, and brussels sprouts. Amazing creamy mashed potatoes for their thanksgiving menu. Sweet corn brulee is not as good as other corn dips, but still nice. Steak has a lovely salt and pepper crust. "
     },
     {
@@ -84,8 +84,8 @@
      "id": 10,
      "text": "Mezzeh",
      "tier": "S",
-     "conf": 37,
-     "note": "Wider variety than Cava, more convenient, and better tasting drinks. Flavorful Mediterranean wraps, makes me feel healthier"
+     "conf": 88,
+     "note": "Wider variety than Cava, more convenient. They used to have great Tractor brand drinks but now they went to regular soda, which makes me sad. But the flavor is still much better. They don't skimp with the sauce. Flavorful Mediterranean wraps, makes me feel healthier"
     },
     {
      "id": 23,
@@ -654,6 +654,13 @@
      "note": "Some REALLY tasty items on there, like the kartoffelpuffer and the german mac n cheese, but the sausages aren't anything crazy. I do like sitting outside on the deck, but inside it's super hot and there were cob webs under the table. If they're gonna do karaoke again, they need to take down the speakers."
     },
     {
+     "id": 1795986636935.0518,
+     "text": "Robbinsville Bar and Grill",
+     "tier": "B",
+     "conf": 40,
+     "note": "Mad they didn't have the chicken tikka masala mac n cheese because I wanted to try it. Tikka masala fries were nice though. "
+    },
+    {
      "id": 92,
      "text": "Jobstown Pizza",
      "tier": "B",
@@ -944,6 +951,13 @@
      "tier": "C",
      "conf": 92,
      "note": "My love for Wawa has faded over time. Pure middle of the road sustenance. I've had some really good experiences like getting the Gobbler and some bad experiences like when they gave me food poisoning. I will eat it as long as it's still not too pricy, but the price is rising."
+    },
+    {
+     "id": 1795986626414.7588,
+     "text": "Pete's Steakhouse",
+     "tier": "C",
+     "note": "Very cheap food, okay flavor for what you get. Burger had a dry kaiser roll. Garlic parm wings didn't taste like garlic parm, but were good. Parking was abysmal though",
+     "conf": 55
     },
     {
      "id": 134,
