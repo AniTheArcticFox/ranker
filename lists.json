@@ -2924,7 +2924,7 @@
      "id": 1795581121932.477,
      "text": "Pitch Black",
      "img": "meshuggah-i",
-     "note": "Wild guitar solo followed by melodic solo, most powerful ending. Shame it ends with a fadeout though. Different vocals in the beginning are interesting. I like that it's in F#",
+     "note": "Wild guitar solo followed by melodic solo, most powerful ending. Shame it ends with a fadeout though. Different vocals in the beginning are interesting, solid. I like that it's in F#",
      "conf": 70,
      "tier": "SS"
     },
@@ -3279,6 +3279,13 @@
      "img": "meshuggah-immutable"
     },
     {
+     "id": 1795583920951.3652,
+     "text": "I Am That Thirst",
+     "tier": "C",
+     "img": "meshuggah-immutable",
+     "note": "The intro downward riff is captivating in how it burns, but I am taken out of it as soon as the guitar starts to wander. It just feels like it comes back in at random times rather than with deliberate choices. The part where the snare cuts out is unique"
+    },
+    {
      "id": 1795583896691.9556,
      "text": "Ligature Marks",
      "img": "meshuggah-immutable",
@@ -3288,12 +3295,6 @@
     {
      "id": 1795583911347.0303,
      "text": "Kaleidoscope",
-     "img": "meshuggah-immutable"
-    },
-    {
-     "id": 1795583920951.3652,
-     "text": "I Am That Thirst",
-     "tier": "",
      "img": "meshuggah-immutable"
     },
     {
@@ -3445,19 +3446,19 @@
      "note": "The part that is actually MUSIC is very foreboding and powerful. Solo is quirky on its own, but takes away from the rest of the track. Once you get to the weird slidy bit though, I cannot listen to it anymore as a track. Just conceptually I love the idea of this being the last song every played in the universe, and everything just explodes at the end with all the tracks playing at once. But it's more a meme than a song. "
     },
     {
-     "id": 1795625387292.2122,
-     "text": "Pineal Gland Optics",
-     "img": "meshuggah-obzen",
-     "tier": "D",
-     "note": "Feels like it's all over the place rhythmically and melodically, yet also somehow repetitive. The solo feels like it's copying something different that doesn't fit in the song at all. I do kind of like the end though"
-    },
-    {
      "id": 1795583434648.7168,
      "text": "Do Not Look Down",
      "tier": "D",
      "img": "meshuggah-koloss",
      "note": "Very weird vibe as a Meshuggah song. Do not enjoy it. Feels incomplete and empty. Solo also feels restrained. ",
      "conf": 82
+    },
+    {
+     "id": 1795625387292.2122,
+     "text": "Pineal Gland Optics",
+     "img": "meshuggah-obzen",
+     "tier": "D",
+     "note": "Feels like it's all over the place rhythmically and melodically, yet also somehow repetitive. Gets boring. The solo feels like it's copying something different that doesn't fit in the song at all. I do kind of like the end though"
     },
     {
      "id": 1795583654443.0781,
