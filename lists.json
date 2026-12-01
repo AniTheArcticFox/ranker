@@ -2917,7 +2917,7 @@
      "text": "New Millennium Cyanide Christ",
      "conf": 100,
      "tier": "SSS",
-     "note": "Best guitar solo of all time. I love the punchy riffs that switch between low, mid, and high level intensity, gives the thick buzzy guitar tone time to really ring out. Very powerful right before the ending fade out. I just love the rhythm and riff that surrounds it",
+     "note": "Best guitar solo of all time. I love the punchy riffs that switch between low, mid, and high level intensity, gives the thick buzzy guitar tone time to really ring out. This one also feels different from a lot of other tracks. The speed and variations of the riff are fast enough that you can still easily follow the 4/4 beat which makes it easier to headbang to. You can loose the 4/4 with some other chaotic shuggah songs if the patterns are too drawn out. Very powerful right before the ending fade out. I just love the rhythm and riff that surrounds it",
      "img": "chaosphere"
     },
     {
@@ -2942,7 +2942,7 @@
      "img": "chaosphere",
      "conf": 67,
      "tier": "SS",
-     "note": "Insanely violent and terrifying song that was too much for me when I first listened, but I've slowly come to appreciate its insanity. I love how fast it shifts to different heavy notes. The buildup to the withering distorted solo that repeatedly gets beat to hell by the underlying riff is just so raw. I appreciate this song for all it is, but you have to be in a mood for it otherwise it sticks out. "
+     "note": "Insanely violent and terrifying song that was too much for me when I first listened, but I've slowly come to appreciate its insanity. I love how fast it shifts to different heavy notes. The buildup to the withering distorted solo that repeatedly gets beat to hell by the underlying riff is just so raw. The high wine in this one is the best use of it in the whole chaosphere album. I appreciate this song for all it is, but you have to be in a mood for it otherwise it sticks out. "
     },
     {
      "id": 1795581404064.252,
@@ -2973,32 +2973,38 @@
      "text": "Shed",
      "img": "meshuggah-catch33",
      "conf": 75,
-     "tier": "S"
+     "tier": "S",
+     "note": "This one at least has a proper start and end. The mysterious whisper and low chugging guitar really build the environment for this one. The low E flat notes really add some punch when they are allowed to ring out. "
     },
     {
      "id": 1795581785372.86,
      "text": "The Exquisite Machinery of Torture",
      "img": "chaosphere",
      "tier": "S",
-     "note": "This video really makes me appreciate the rhythm of the song a lot more: https://youtu.be/0wLDUfCYPOc?si=rBQ-MHFTQKjhMNUW\n"
+     "note": "The vocals are just so powerful in this one, switching between the gruel whisper to the loud \"I\" really gets me, a snaking crunchy melody to follow. This video really makes me appreciate the rhythm of the song a lot more: https://youtu.be/0wLDUfCYPOc?si=rBQ-MHFTQKjhMNUW\n"
     },
     {
      "id": 1795581791442.5227,
      "text": "In Death Is Life",
      "img": "meshuggah-catch33",
-     "tier": "S"
+     "tier": "S",
+     "note": "Best melody on the whole album, but it just cuts off too short and it's jarring. "
     },
     {
      "id": 1795581794936.9282,
      "text": "Phantoms",
      "img": "meshuggah-immutable",
-     "tier": "A"
+     "tier": "A",
+     "note": "Fantastic environment and feel from the riff, a nice mix of the chugging and string burn sound, avoids being repetitive until the end bit that is just a low E string. That's the only kinda flat part for me. Only a bit miffed by the sound being a bit washed, but that seems to be a problem with the guitar tone on the whole album",
+     "conf": 71
     },
     {
      "id": 1795581799678.0964,
      "text": "War",
      "img": "meshuggah-rare-trax",
-     "tier": "A"
+     "tier": "A",
+     "note": "Absolute madness, lots of fun to play on clone hero. I just love the sheer intensity and how it beats the hell out of the speakers with the drums. Solo is kind of wacky, but I do like how it ends. Learning the history of it and the little laugh towards the end adds to the charm lol",
+     "conf": 74
     },
     {
      "id": 1795581916318.475,
@@ -3012,38 +3018,47 @@
      "id": 1795581804448.131,
      "text": "Future Breed Machine",
      "img": "meshuggah-destroy-erase-improve",
-     "tier": "A"
+     "tier": "A",
+     "note": "The high guitar plucks switch between being jarring and being imposing. I just love how fast and chaotic this one gets right after the intro, along with the group shout vocals. Nice and punchy at such high speeds that it gets adrenaline running. ",
+     "conf": 84
     },
     {
      "id": 1795581902187.8428,
      "text": "Marrow",
      "img": "meshuggah-koloss",
-     "tier": "A"
+     "tier": "A",
+     "note": "First introduction to Koloss. Has a fantastic first solo and intro riff. I just don't really like how it manages the verses with the low choke guitar. Still some really great headbanger parts in there. ",
+     "conf": 62
     },
     {
      "id": 1795582270125.8748,
      "text": "I",
      "img": "meshuggah-i",
      "note": "Doesn't really count as a 'song,' but there's so much I love in here, particularly from the buildup to the solo / in the middle til before it slows down at the end. Sometimes it does go on a bit too long though. Iconic chaotic solo",
-     "tier": "A"
+     "tier": "A",
+     "conf": 75
     },
     {
      "id": 1795581927832.3774,
      "text": "Demiurge",
      "img": "meshuggah-koloss",
-     "tier": "A"
+     "tier": "A",
+     "note": "Such an imposing intro",
+     "conf": 73
     },
     {
      "id": 1795581939772.487,
      "text": "Swarm",
      "img": "meshuggah-koloss",
-     "tier": "A"
+     "tier": "A",
+     "note": "It's a bit better on the Ophidian Trek, but I really like the imagery in this one. Constant beating rhythm of the guitar and drums makes you scared for what's to come, paired with a nasty shrill solo that gives me goosebumps. "
     },
     {
      "id": 1795581956042.4885,
      "text": "The Hurt that Finds You First",
      "img": "meshuggah-koloss",
-     "tier": "A"
+     "tier": "A",
+     "note": "Originally didn't like this one because of the aharmonies, but the heavy punch of each shifting chord overpowers that in a good way. Only part I don't like is right before the choke chord breakdown. Interesting calmer ending too"
     },
     {
      "id": 1795581975101.5176,
@@ -3137,7 +3152,8 @@
      "id": 1795583906897.176,
      "text": "They Move Below",
      "tier": "B",
-     "img": "meshuggah-immutable"
+     "img": "meshuggah-immutable",
+     "note": "First introduction to immutable. I like how this is one of the few instrumental tracks they've done that dips into the heavier ranges, but also gives you some echoing ambience in the beginning. Again though, the guitar tone just misses me on this album. "
     },
     {
      "id": 1795583716100.592,
@@ -3265,7 +3281,9 @@
     {
      "id": 1795583896691.9556,
      "text": "Ligature Marks",
-     "img": "meshuggah-immutable"
+     "img": "meshuggah-immutable",
+     "tier": "C",
+     "note": "Slow and not very interesting melodically. Feels incomplete. I don't like how the isolated high guitar wanders. Once the low guitar starts to move around it's a bit better though"
     },
     {
      "id": 1795583911347.0303,
@@ -3419,11 +3437,50 @@
      "img": "meshuggah-koloss"
     },
     {
+     "id": 1795583056137.4263,
+     "text": "Elastic",
+     "img": "chaosphere",
+     "tier": "D",
+     "conf": 85,
+     "note": "The part that is actually MUSIC is very foreboding and powerful. Solo is quirky on its own, but takes away from the rest of the track. Once you get to the weird slidy bit though, I cannot listen to it anymore as a track. Just conceptually I love the idea of this being the last song every played in the universe, and everything just explodes at the end with all the tracks playing at once. But it's more a meme than a song. "
+    },
+    {
+     "id": 1795625387292.2122,
+     "text": "Pineal Gland Optics",
+     "img": "meshuggah-obzen",
+     "tier": "D",
+     "note": "Feels like it's all over the place rhythmically and melodically, yet also somehow repetitive. The solo feels like it's copying something different that doesn't fit in the song at all. I do kind of like the end though"
+    },
+    {
+     "id": 1795583434648.7168,
+     "text": "Do Not Look Down",
+     "tier": "D",
+     "img": "meshuggah-koloss",
+     "note": "Very weird vibe as a Meshuggah song. Do not enjoy it. Feels incomplete and empty. Solo also feels restrained. ",
+     "conf": 82
+    },
+    {
+     "id": 1795583654443.0781,
+     "text": "Mind's Mirrors",
+     "tier": "D",
+     "note": "Very weird, do not enjoy listening to it. Only serves as an interlude to In Death - Is Life. The low drone is interesting, but I don't like anything else about the track. ",
+     "conf": 73,
+     "img": "meshuggah-catch33"
+    },
+    {
      "id": 1795583735906.8542,
      "text": "Soul Burn",
      "img": "meshuggah-destroy-erase-improve",
      "tier": "D",
      "note": "Too slow and inharmonic with the chords at the beginning. Doesn't do anything interesting for me except for the solo being kinda interesting. "
+    },
+    {
+     "id": 1795583902761.118,
+     "text": "God He Sees in Mirrors",
+     "img": "meshuggah-immutable",
+     "tier": "D",
+     "note": "Constant sliding makes me a bit nauseous. Just going up and down the whole time in an unpleasant way. Chorded section is unique, but feels a bit out of place. Also a unique solo, but it doesn't feel like it fits the underlying riff. ",
+     "conf": 71
     },
     {
      "id": 1795583846071.6584,
@@ -3433,41 +3490,11 @@
      "img": "nothing"
     },
     {
-     "id": 1795583902761.118,
-     "text": "God He Sees in Mirrors",
-     "img": "meshuggah-immutable",
-     "tier": "D",
-     "note": "Constant sliding makes me a bit nauseous. Just going up and down the whole time in an unpleasant way. Chorded section is unique, but feels a bit out of place. Also a unique solo, but it doesn't feel like it fits the underlying riff. "
-    },
-    {
-     "id": 1795583056137.4263,
-     "text": "Elastic",
-     "img": "chaosphere",
-     "tier": "D",
-     "conf": 85,
-     "note": "The part that is actually MUSIC is very foreboding and powerful. Solo is quirky on its own, but takes away from the rest of the track. Once you get to the weird slidy bit though, I cannot listen to it anymore as a track. Just conceptually I love the idea of this being the last song every played in the universe, and everything just explodes at the end with all the tracks playing at once. But it's more a meme than a song. "
-    },
-    {
-     "id": 1795583434648.7168,
-     "text": "Do Not Look Down",
-     "tier": "D",
-     "img": "meshuggah-koloss",
-     "note": "Very weird vibe as a Meshuggah song. Do not enjoy it"
-    },
-    {
      "id": 1795583551008.2192,
      "text": "By the Ton",
      "tier": "D",
      "img": "meshuggah-the-violent-sleep-of-reason",
      "note": "Dissonant triplet notes in the beginning do not sound good to me. Do not like chasing the guitar for this melody. Feels like it's missing something. Alternating up and down riff feels weird. The only part I like is with the drum rolls. "
-    },
-    {
-     "id": 1795583654443.0781,
-     "text": "Mind's Mirrors",
-     "tier": "D",
-     "note": "Very weird, do not enjoy listening to it. Only serves as an interlude to In Death - Is Life. The low drone is interesting, but I don't like anything else about the track. ",
-     "conf": 73,
-     "img": "meshuggah-catch33"
     },
     {
      "id": 1795583833056.2058,
@@ -3496,13 +3523,6 @@
      "img": "meshuggah-rare-trax",
      "tier": "D",
      "note": "A riff that sounds like a bridge. Galloping first verse is odd. Then it just kinda falls apart. "
-    },
-    {
-     "id": 1795625387292.2122,
-     "text": "Pineal Gland Optics",
-     "img": "meshuggah-obzen",
-     "tier": "D",
-     "note": "Feels like it's all over the place rhythmically and melodically, yet also somehow repetitive. The solo feels like it's copying something different that doesn't fit in the song at all. I do kind of like the end though"
     },
     {
      "id": 1795620168403.5813,
