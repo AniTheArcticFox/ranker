@@ -6,13 +6,13 @@
   "meshuggah-the-violent-sleep-of-reason": 1795618873727,
   "meshuggah-obzen": 1795625399351,
   "meshuggah-catch33": 1795619420521,
-  "meshuggah-rare-trax": 1795620341975,
+  "meshuggah-rare-trax": 1796441556645,
   "nothing": 1795619207298,
   "meshuggah-humiliative": 1796327416863,
   "meshuggah-immutable": 1795619032151,
   "meshuggah-destroy-erase-improve": 1796318770169,
   "meshuggah-koloss": 1795618882915,
-  "meshuggah-contradictions": 1796402851716
+  "meshuggah-contradictions": 1796440345354
  },
  "lists": [
   {
@@ -3183,6 +3183,13 @@
      "note": "Short because it's just a snippet in the catch 33 album with the ending bit tacked on. I really like the higher drones and powerful scream + the guitars all coming together. Do not care for the actual ending though. Just weird plinky guitars, will probably skip that. But at least the first part is pretty great. "
     },
     {
+     "id": 1795583712732.4094,
+     "text": "Dehumanization",
+     "img": "meshuggah-catch33",
+     "note": "Same problem as all the Catch Thirtythree songs. Doesn't feel like it has a proper start and end, which makes it hard to listen to on its own. The tension building in this section with the heavy drums and high drone is incredible. I do like the triplet punches in the beginning as well, though the \"solo\" is hit or miss. ",
+     "tier": "B"
+    },
+    {
      "id": 1795583906897.176,
      "text": "They Move Below",
      "tier": "B",
@@ -3221,15 +3228,29 @@
      "id": 1795583636992.03,
      "text": "Imprint of the Un-Saved",
      "img": "meshuggah-catch33",
-     "note": "Basically the same song as Autonomy lost, note for note, just doesn't handle the start as good. ",
+     "note": "Basically the same song as Autonomy lost, just doesn't handle the start as good. ",
      "tier": "B"
+    },
+    {
+     "id": 1795583708680.297,
+     "text": "Personae Non Gratae",
+     "img": "meshuggah-catch33",
+     "tier": "B",
+     "note": "Same problem as all the Catch Thirtythree songs. Doesn't feel like it has a proper start and end, which makes it hard to listen to on its own. Still has good intensity from the increased snares and shifts in the guitar riff, but the chorded bits do feel a bit weird. "
+    },
+    {
+     "id": 1795583703532.6272,
+     "text": "In Death - Is Death",
+     "img": "meshuggah-catch33",
+     "tier": "B",
+     "note": "This has the OPPOSITE problem of the other Catch Thirtythree songs. Why did they stuff like a quarter of the album in one song? Has some parts I really enjoy here, like when the riff chills out for a bit and then starts to echo Is Life with different more intense notes, but the long ambient section is not my favorite. "
     },
     {
      "id": 1795582261421.2031,
      "text": "I am Colossus",
      "tier": "B",
      "img": "meshuggah-koloss",
-     "note": "Too slow for the most part, but I do like that one ascending triplet rhythm that reminds me of like a beta monstrocity "
+     "note": "Too slow for the most part, but I do like that one ascending triplet rhythm that reminds me of like a beta monstrocity. Not a big fan of the intro or first verses. The air raid siren guitar is kind of cool though."
     },
     {
      "id": 1795583932561.639,
@@ -3278,21 +3299,6 @@
      "id": 1795583610510.6206,
      "text": "Into Decay",
      "img": "meshuggah-the-violent-sleep-of-reason"
-    },
-    {
-     "id": 1795583703532.6272,
-     "text": "In Death - Is Death",
-     "img": "meshuggah-catch33"
-    },
-    {
-     "id": 1795583708680.297,
-     "text": "Personae Non Gratae",
-     "img": "meshuggah-catch33"
-    },
-    {
-     "id": 1795583712732.4094,
-     "text": "Dehumanization",
-     "img": "meshuggah-catch33"
     },
     {
      "id": 1795583891361.233,
@@ -3450,6 +3456,13 @@
      "note": "I hate that panning shit they do in the middle. Melody just seems kinda all over the place, same with the solo. But I do very much like the riff after the \"sane me\" part. "
     },
     {
+     "id": 1796402742894.3801,
+     "text": "Choirs of Devastation",
+     "img": "meshuggah-contradictions",
+     "tier": "C",
+     "note": "I am so mad at this song because the middle is actually super cool, but they surround it with nonsense. This would be so good if they didn't focus on that acoustic guitar and strange spoken word stuff."
+    },
+    {
      "id": 1795583755547.2666,
      "text": "Inside What's Within Behind",
      "img": "meshuggah-destroy-erase-improve",
@@ -3464,18 +3477,11 @@
      "note": "Brings new life to the track, but also takes a lot of its old life out. The solo in this one is no where near as good as how the original comes off and the higher guitar whine feels weird slowed down. Most of the power is gone, post solo sounds weird."
     },
     {
-     "id": 1795619513201.296,
-     "text": "Don't Speak",
-     "img": "meshuggah-rare-trax",
+     "id": 1796402691839.2708,
+     "text": "Erroneous Manipulation",
+     "img": "meshuggah-contradictions",
      "tier": "C",
-     "note": "Guitar tone is shrill and hard to hear through, but I like the energy a good bit, the pulsating guitar. Guitar chords don't sound the best at times though, better in the car / without headphones. "
-    },
-    {
-     "id": 1795583496243.676,
-     "text": "The Last Vigil",
-     "tier": "C",
-     "note": "Makes me think of the light room from Sonic Unleashed. Nice reverberated elements that I enjoy for a moment. I do wish the melody went somewhere though. Ends up feeling repetitive",
-     "img": "meshuggah-koloss"
+     "note": "Actually has some pretty cool parts like towards the end and the second half of the solo, along with the downward chugging steps, but the meshullica vocals and odd bass do really bring it down. The second half of the song is far superior to the first."
     },
     {
      "id": 1795583056137.4263,
@@ -3484,6 +3490,26 @@
      "tier": "C",
      "conf": 85,
      "note": "The part that is actually MUSIC is very foreboding and powerful. Solo is quirky on its own, but takes away from the rest of the track. Once you get to the weird slidy bit though, I cannot listen to it anymore as a track. Just conceptually I love the idea of this being the last song every played in the universe, and everything just explodes at the end with all the tracks playing at once. But it's more a meme than a song. Also I can't cut out the end bit without it feeling like a weird cut"
+    },
+    {
+     "id": 1795583496243.676,
+     "text": "The Last Vigil",
+     "tier": "C",
+     "note": "Makes me think of the light room from Sonic Unleashed. Nice reverberated elements that I enjoy for a moment. I do wish the melody went somewhere though. Ends up feeling repetitive and not too interesting to warrant a re-listen",
+     "img": "meshuggah-koloss"
+    },
+    {
+     "id": 1795619513201.296,
+     "text": "Don't Speak",
+     "img": "meshuggah-rare-trax",
+     "tier": "C",
+     "note": "Guitar tone is shrill and hard to hear through, but I like the energy a good bit, the pulsating guitar. Guitar chords don't sound the best at times though, better in the car / without headphones. "
+    },
+    {
+     "id": 1796439441163.035,
+     "line": true,
+     "label": "I am willing to still say \"I like this song\"",
+     "dir": "up"
     },
     {
      "id": 1795583822911.618,
@@ -3519,8 +3545,8 @@
     {
      "id": 1795620280202.872,
      "text": "Cadaverous Mastication",
-     "img": "meshuggah-rare-trax",
-     "note": "Meshullica again. Just no power, weird vocals. That one soloish riff is pretty neat, and I really enjoy when it starts to get to that ambient part, but that's it. I might just isolate that part. ",
+     "img": "meshuggah-contradictions",
+     "note": "Meshullica again. Weird vocals and low powered guitars. That one soloish riff is pretty neat, and I really enjoy when it starts to get to that ambient part, but that's it. I might just isolate that part. The first solo is strange, but the second is sweet.",
      "tier": "D"
     },
     {
@@ -3576,27 +3602,48 @@
      "conf": 82
     },
     {
-     "id": 1796402684489.5518,
-     "text": "Paralyzing Ignorance",
+     "id": 1796402724351.9695,
+     "text": "Greed",
      "img": "meshuggah-contradictions",
      "tier": "D",
-     "note": "Melodically all over the place, loud bass is distracting. The rhythm isn't bad at the fast parts, but it doesn't hold. Solo and followup just sound so weird"
+     "note": "Intro is pretty badass. Even the chaotic part that follows keeps my attention pretty well, but once the vocals come in I am less interested. The solos suck though. That staccato section that follows the first one would have been really good years later once they learned how to make super beefy guitar tones."
     },
     {
      "id": 1795620138003.1938,
      "text": "Internal Evidence",
-     "note": "Meshulllica? Feels like it would have been on Contradictions Collapse. Rhythm is cool, but there's not enough power, melody is strange. First solo is very confusing decision wise, but the second one is interesting to listen to. Gives some sol niger vibes. Oh but then they do the group vocal thing switching back and forth real fast-",
+     "note": "Meshulllica. Rhythm is cool, but there's not enough power, melody is strange. First solo is very confusing decision wise, but the second one is interesting to listen to. Gives some sol niger vibes. Oh but then they do the group vocal thing switching back and forth real fast-",
      "tier": "D",
-     "img": "meshuggah-rare-trax",
+     "img": "meshuggah-contradictions",
      "conf": 70
+    },
+    {
+     "id": 1796402684489.5518,
+     "text": "Paralyzing Ignorance",
+     "img": "meshuggah-contradictions",
+     "tier": "D",
+     "note": "Meshullica. Melodically all over the place, loud bass is distracting. The rhythm isn't bad at the fast parts, but it doesn't hold. Solo and followup just sound so weird"
     },
     {
      "id": 1795620149653.3906,
      "text": "Abnegating Cecity",
-     "img": "meshuggah-rare-trax",
-     "tier": "D",
-     "note": "A riff that sounds like a bridge. Galloping first verse is odd. Then it just kinda falls apart. ",
+     "img": "meshuggah-contradictions",
+     "tier": "F",
+     "note": "A riff that sounds like a bridge. Galloping first verse is odd. Then it just kinda falls apart. A lot of weird bits in here",
      "conf": 83
+    },
+    {
+     "id": 1796402716675.2827,
+     "text": "We'll Never See the Day",
+     "img": "meshuggah-contradictions",
+     "tier": "F",
+     "note": "At least this one's not too absurd with its rhythms, but doesn't do anything special for me... wait a minute, spoke too soon about the rhythm bit... WHY a SITAR? God damn what were they smoking when they made this?"
+    },
+    {
+     "id": 1796402706439.5803,
+     "text": "Qualms of Reality",
+     "img": "meshuggah-contradictions",
+     "tier": "F",
+     "note": "The early rhythm and panning in this one piss me off. Scratchy meshullica vocals particularly stand out as weird on this one. A lot of weirdness and just clunky riffs. Why is there a dollar store acoustic guitar in here? And the transition in and out of that solo is just so jarring. "
     },
     {
      "id": 1796318752983.116,
@@ -3606,20 +3653,20 @@
      "note": "Very grating, hard to listen to as prolonged as it is. Very weird alien vocals. Feels like they're just experimenting with stuff. Some of it sounds good, but it doesn't feel like a song structurally. Why is there so much empty space?"
     },
     {
-     "id": 1795620168403.5813,
-     "text": "Debt of Nature",
-     "img": "meshuggah-rare-trax",
-     "tier": "F",
-     "note": "Vocals are weird here again. Goofy bouncy rhythm jumping around guitar notes. Bass is flitting through the guitar and drums in a weird way. Doesn't feel like the instruments are cohesive at all",
-     "conf": 86
-    },
-    {
      "id": 1795620263993.1638,
      "text": "Sovereigns Morbidity",
      "img": "meshuggah-rare-trax",
      "tier": "F",
-     "note": "Meshullica, so weak and doesn't hold together really at all. Doesn't feel like it's following a rhythm at times. Weird vocals",
+     "note": "Meshullica, so weak and doesn't hold together really at all. Doesn't feel like it's following a rhythm at times. Weird vocals. Did they actually pitch down the vocals in post production to do those falloffs? Very brief moments that caught my attention, but not enough to make an enjoyable experience for me. Solo is super weird",
      "conf": 84
+    },
+    {
+     "id": 1795620168403.5813,
+     "text": "Debt of Nature",
+     "img": "meshuggah-rare-trax",
+     "tier": "F",
+     "note": "Meshullica. Vocals are weird here again. Goofy bouncy rhythm jumping around guitar notes. Bass is flitting through the guitar and drums in a weird way. Doesn't feel like the instruments are cohesive at all",
+     "conf": 86
     },
     {
      "id": 1795619573897.0266,
@@ -3628,31 +3675,6 @@
      "img": "meshuggah-rare-trax",
      "note": "Wtf",
      "conf": 83
-    },
-    {
-     "id": 1796402691839.2708,
-     "text": "Erroneous Manipulation",
-     "img": "meshuggah-contradictions"
-    },
-    {
-     "id": 1796402706439.5803,
-     "text": "Qualms of Reality",
-     "img": "meshuggah-contradictions"
-    },
-    {
-     "id": 1796402716675.2827,
-     "text": "We'll Never See the Day",
-     "img": "meshuggah-contradictions"
-    },
-    {
-     "id": 1796402724351.9695,
-     "text": "Greed",
-     "img": "meshuggah-contradictions"
-    },
-    {
-     "id": 1796402742894.3801,
-     "text": "Choirs of Devastation",
-     "img": "meshuggah-contradictions"
     }
    ]
   }
