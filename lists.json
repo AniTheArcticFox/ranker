@@ -11,7 +11,8 @@
   "meshuggah-humiliative": 1796327416863,
   "meshuggah-immutable": 1795619032151,
   "meshuggah-destroy-erase-improve": 1796318770169,
-  "meshuggah-koloss": 1795618882915
+  "meshuggah-koloss": 1795618882915,
+  "meshuggah-contradictions": 1796402851716
  },
  "lists": [
   {
@@ -3301,18 +3302,18 @@
      "tier": "C"
     },
     {
-     "id": 1795583920951.3652,
-     "text": "I Am That Thirst",
-     "tier": "C",
-     "img": "meshuggah-immutable",
-     "note": "The intro downward riff is captivating in how it burns, but I am taken out of it as soon as the guitar starts to wander. It just feels like it comes back in at random times rather than with deliberate choices. The part where the snare cuts out is unique, as well as the multiple overlapping arpeggiated chords"
-    },
-    {
      "id": 1795582265229.7312,
      "text": "Neurotica",
      "tier": "C",
      "img": "chaosphere",
      "note": "Very much enjoy the fast vocals and biting guitar underneath it, but the intro riff feels oddly light hearted for the album. Terrible solo though. Ending is stupid. Also confused about what the low note is supposed to be, B flat or B. Different listening experience depending on which one I hear. "
+    },
+    {
+     "id": 1795583920951.3652,
+     "text": "I Am That Thirst",
+     "tier": "C",
+     "img": "meshuggah-immutable",
+     "note": "The intro downward riff is captivating in how it burns, but I am taken out of it as soon as the guitar starts to wander. It just feels like it comes back in at random times rather than with deliberate choices. The part where the snare cuts out is unique, as well as the multiple overlapping arpeggiated chords"
     },
     {
      "id": 1795583816707.477,
@@ -3575,9 +3576,16 @@
      "conf": 82
     },
     {
+     "id": 1796402684489.5518,
+     "text": "Paralyzing Ignorance",
+     "img": "meshuggah-contradictions",
+     "tier": "D",
+     "note": "Melodically all over the place, loud bass is distracting. The rhythm isn't bad at the fast parts, but it doesn't hold. Solo and followup just sound so weird"
+    },
+    {
      "id": 1795620138003.1938,
      "text": "Internal Evidence",
-     "note": "Meshulllica? Feels like it would have been on Contradictions Collapse. Rhythm is cool, but there's not enough power, melody is strange. First solo is very confusing decision wise, but the second one is interesting to listen to. Gives some sol niger vibes with a solo. Oh but then they do the group vocal thing switching back and forth real fast-",
+     "note": "Meshulllica? Feels like it would have been on Contradictions Collapse. Rhythm is cool, but there's not enough power, melody is strange. First solo is very confusing decision wise, but the second one is interesting to listen to. Gives some sol niger vibes. Oh but then they do the group vocal thing switching back and forth real fast-",
      "tier": "D",
      "img": "meshuggah-rare-trax",
      "conf": 70
@@ -3620,6 +3628,31 @@
      "img": "meshuggah-rare-trax",
      "note": "Wtf",
      "conf": 83
+    },
+    {
+     "id": 1796402691839.2708,
+     "text": "Erroneous Manipulation",
+     "img": "meshuggah-contradictions"
+    },
+    {
+     "id": 1796402706439.5803,
+     "text": "Qualms of Reality",
+     "img": "meshuggah-contradictions"
+    },
+    {
+     "id": 1796402716675.2827,
+     "text": "We'll Never See the Day",
+     "img": "meshuggah-contradictions"
+    },
+    {
+     "id": 1796402724351.9695,
+     "text": "Greed",
+     "img": "meshuggah-contradictions"
+    },
+    {
+     "id": 1796402742894.3801,
+     "text": "Choirs of Devastation",
+     "img": "meshuggah-contradictions"
     }
    ]
   }
