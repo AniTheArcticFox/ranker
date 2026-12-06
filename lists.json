@@ -5,7 +5,7 @@
   "meshuggah-i": 1795582276934,
   "meshuggah-the-violent-sleep-of-reason": 1795618873727,
   "meshuggah-obzen": 1795625399351,
-  "meshuggah-catch33": 1795619420521,
+  "meshuggah-catch33": 1796535368011,
   "meshuggah-rare-trax": 1796441556645,
   "nothing": 1795619207298,
   "meshuggah-humiliative": 1796327416863,
@@ -297,6 +297,13 @@
      "tier": "S",
      "conf": 67,
      "note": "Expensive, but tasty white pie. Red pie is just pretty good."
+    },
+    {
+     "id": 1796531234302.652,
+     "text": "J.B Dawson's",
+     "tier": "S",
+     "conf": 75,
+     "note": "Had some pretty lovely garlic chicken and potatoes, tasted a bit like shrimp scampi. Also the best baked beans I've had, basically a chili. Ribs were flavorful but could use a bit more meat. Very fast service and nice environment. Only their bread is not good."
     },
     {
      "id": 41,
@@ -3274,6 +3281,13 @@
      "note": "Really like the tempo and rhythm of this one in the first half, just don't like the high guitar going up and down as much. Solo is interesting but not top notch"
     },
     {
+     "id": 1796535334880.3245,
+     "text": "Re-Inanimate",
+     "tier": "B",
+     "img": "meshuggah-catch33",
+     "note": "Same problem as all the Catch Thirtythree songs. Doesn't feel like it has a proper start and end, which makes it hard to listen to on its own. Second half is good, first half is not so great"
+    },
+    {
      "id": 1795583891361.233,
      "text": "Light the Shortening Fuse",
      "img": "meshuggah-immutable",
@@ -3380,13 +3394,6 @@
      "note": "The first half doesn't really sit well with me, but it does get good towards the end though where it brings in some variation"
     },
     {
-     "id": 1795583896691.9556,
-     "text": "Ligature Marks",
-     "img": "meshuggah-immutable",
-     "tier": "C",
-     "note": "Slow and not very interesting melodically. Feels incomplete. I don't like how the isolated high guitar wanders. Once the low guitar starts to move around it's a bit better though"
-    },
-    {
      "id": 1795583765656.0251,
      "text": "Suffer in Truth",
      "img": "meshuggah-destroy-erase-improve",
@@ -3406,6 +3413,13 @@
      "img": "meshuggah-koloss",
      "tier": "C",
      "note": "Beginning note plucking is annoying. Largely slow and not super inspiring because it spends most of its time in the choke ranges, but the solo is neat in its difference. "
+    },
+    {
+     "id": 1795583896691.9556,
+     "text": "Ligature Marks",
+     "img": "meshuggah-immutable",
+     "tier": "C",
+     "note": "Slow and not very interesting melodically. Feels incomplete. I don't like how the isolated high guitar wanders. Once the low guitar starts to move around it's a bit better though"
     },
     {
      "id": 1795583647736.2063,
@@ -3508,10 +3522,17 @@
      "conf": 82
     },
     {
+     "id": 1795583566005.2856,
+     "text": "Violent Sleep of Reason",
+     "img": "meshuggah-the-violent-sleep-of-reason",
+     "tier": "D",
+     "note": "I like when I catch onto the 4/4 rhythm, but it is hard to hold onto it because the chugs keep throwing me off. The first riff after the intro is good, and the SECOND drone is good, but the first drone is hard to listen to, same with the solo being very strange. The second half is when things generally get better."
+    },
+    {
      "id": 1795583610510.6206,
      "text": "Into Decay",
      "img": "meshuggah-the-violent-sleep-of-reason",
-     "note": "Unique crunchy intro. I don't like how it tries to pull a \"Sublevels\" though, or how much it slows down after the intro. Some cool melody around the middle, but there is a bit too much grit.",
+     "note": "Unique crunchy intro. I don't like how it tries to pull a \"Sublevels\" though, or how much it slows down after the intro. There are a few good chords in here but not enough",
      "tier": "D"
     },
     {
@@ -3520,13 +3541,6 @@
      "img": "meshuggah-obzen",
      "tier": "D",
      "note": "Feels like it's all over the place rhythmically and melodically, yet also somehow repetitive. Gets boring. The solo feels like it's copying something different that doesn't fit in the song at all. I do kind of like the end though"
-    },
-    {
-     "id": 1795583566005.2856,
-     "text": "Violent Sleep of Reason",
-     "img": "meshuggah-the-violent-sleep-of-reason",
-     "tier": "D",
-     "note": "I like when I catch onto the 4/4 rhythm, but it is hard to hold onto it because the chugs keep throwing me off. The drone in this one is hard to listen to, same with the solo being very strange. The high section in the early second half is pretty cool though. The second half is when things generally get better."
     },
     {
      "id": 1795583593522.7102,
@@ -3565,13 +3579,6 @@
      "note": "Guitar tone is shrill and hard to hear through, abjectly terrible chord choices, but I'm torn because I really like the rhythm and energy for how punchy it can be. If you're listening with headphones, it sounds much worse than in the car where you can't hear the notes as clearly. Feels like they leaned too far in the chaos. I like what they were going for with the solo, but it's completely washed out by the underlying riff."
     },
     {
-     "id": 1795583761097.614,
-     "text": "Terminal Illusions",
-     "img": "meshuggah-destroy-erase-improve",
-     "tier": "D",
-     "note": "Feels like a record skipping. Not a good rhythm at all. The solo is almost good apart from the gross low notes that make their way in. Those stupid panning vocals again..."
-    },
-    {
      "id": 1795583902761.118,
      "text": "God He Sees in Mirrors",
      "img": "meshuggah-immutable",
@@ -3585,6 +3592,13 @@
      "tier": "D",
      "img": "meshuggah-the-violent-sleep-of-reason",
      "note": "Dissonant triplet notes in the beginning do not sound good to me. Do not like chasing the guitar for this melody. Feels like it's missing something. Alternating up and down riff feels weird. The only part I like is with the drum rolls towards the end"
+    },
+    {
+     "id": 1795583761097.614,
+     "text": "Terminal Illusions",
+     "img": "meshuggah-destroy-erase-improve",
+     "tier": "D",
+     "note": "Feels like a record skipping. Not a good rhythm at all. The solo is almost good apart from the gross low notes that make their way in. Those stupid panning vocals again..."
     },
     {
      "id": 1795620158526.2034,
