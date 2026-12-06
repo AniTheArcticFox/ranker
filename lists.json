@@ -3020,7 +3020,7 @@
      "id": 1796325742171.8022,
      "text": "Ritual",
      "img": "meshuggah-humiliative",
-     "note": "Kickass intro. Best case scenario for Meshullica. The groove really pushes through and makes this one memorable. Can't believe how late I found out about this track. Has a wonderful mix of the heavy stuff and the melodic ranges.  The only drawback is the vocals sometimes being grating, and the breakdown after the solo / the ending isn't the best. The melodic parts are really compelling too. Being in the F and F# range really does numbers for me. Awesome solo",
+     "note": "Kickass intro and solo. Best case scenario for Meshullica. The groove really pushes through and makes this one memorable. Can't believe how late I found out about this track. Has a wonderful mix of the heavy stuff and the melodic ranges.  The only drawback is the vocals sometimes being grating, and the breakdown after the solo / the ending isn't the best. The melodic parts are really compelling too. Being in the F and F# range really does numbers for me.",
      "tier": "S"
     },
     {
@@ -3038,6 +3038,13 @@
      "tier": "S",
      "note": "I just love how fast and chaotic this one gets right after the intro, along with the group shout vocals. Nice and punchy at such high speeds that it gets adrenaline running. The only hit or miss bit is the solo for me.",
      "conf": 84
+    },
+    {
+     "id": 1795581956042.4885,
+     "text": "The Hurt that Finds You First",
+     "img": "meshuggah-koloss",
+     "tier": "S",
+     "note": "Originally didn't like this one because of the aharmonies, but the heavy punch of each shifting chord overpowers that in a good way. That first verse riff gives me chills for how fast and tense it feels. Only part I don't like is right before the choke chord breakdown. Interesting calmer ending too"
     },
     {
      "id": 1795581902187.8428,
@@ -3070,11 +3077,11 @@
      "note": "Incredible as an opener track for a live show. A deep foreboding crunch that is barely contained when the higher melody starts. The whispers matched with the echoing high guitar is really atmospheric"
     },
     {
-     "id": 1795581956042.4885,
-     "text": "The Hurt that Finds You First",
-     "img": "meshuggah-koloss",
+     "id": 1795583419581.0872,
+     "text": "Dancers to a Discordant System",
+     "img": "meshuggah-obzen",
      "tier": "A",
-     "note": "Originally didn't like this one because of the aharmonies, but the heavy punch of each shifting chord overpowers that in a good way. Only part I don't like is right before the choke chord breakdown. Interesting calmer ending too"
+     "note": "Interesting solo, the intro takes a second to get into, but once the heavier guitar fills in behind the light guitar it hits much better. I like what this one does melodically. I like the droning strums at the end a good bit too"
     },
     {
      "id": 1795581975101.5176,
@@ -3082,13 +3089,6 @@
      "img": "meshuggah-koloss",
      "tier": "A",
      "note": "Such a powerful punchy track, but the main riff does get a bit repetitive. The chorus and bridge are super intense though. Love the vibe of this one, and the chaotic solo. "
-    },
-    {
-     "id": 1795583419581.0872,
-     "text": "Dancers to a Discordant System",
-     "img": "meshuggah-obzen",
-     "tier": "A",
-     "note": "Interesting solo, the intro takes a second to get into, but once the heavier guitar fills in behind the light guitar it hits much better. I like what this one does melodically. I like the droning strums at the end a good bit too"
     },
     {
      "id": 1795582250656.8672,
@@ -3134,11 +3134,11 @@
      "note": "Less chaotic than Concatenation, but I like how it concentrates in the solo. I do kind of lose interest once it slows down though. Like the bite of the bit with the high drone"
     },
     {
-     "id": 1795583748936.2402,
-     "text": "Acrid Placidity",
-     "img": "meshuggah-destroy-erase-improve",
-     "note": "Unusual to have the orchestral instruments in there, but a refreshing break in the middle of all the intensity. Probably one of their best melodic tracks. Only loses points for the slidey ending being weird. ",
-     "tier": "B"
+     "id": 1795583599094.248,
+     "text": "Nostrum",
+     "img": "meshuggah-the-violent-sleep-of-reason",
+     "tier": "B",
+     "note": "Lead in picking up from Stifled sets the tone well and builds anxiety, and the following riffs do a decent job of holding onto it, but they could be more intense. When the faster drums kick in, that's when I really get hyped. Feels like a darker Marrow. Easily the most complex solo in the whole discography. Not the best to listen to, but certainly impressive. That bit right before the ending rivals the emotion of the end of stifled, but doesn't last nearly long enough"
     },
     {
      "id": 1795582004489.219,
@@ -3166,6 +3166,13 @@
      "text": "Kaleidoscope",
      "img": "meshuggah-immutable",
      "note": "Very heavy feel that carries, but I'm not a big fan of the wandering melody. Solo is just okay. Feels like a thicker Monstrocity without as many of the parts that make it interesting. Still a good sound overall though",
+     "tier": "B"
+    },
+    {
+     "id": 1795583748936.2402,
+     "text": "Acrid Placidity",
+     "img": "meshuggah-destroy-erase-improve",
+     "note": "Unusual to have the orchestral instruments in there, but a refreshing break in the middle of all the intensity. Probably one of their best melodic tracks. Only loses points for the slidey ending being weird. ",
      "tier": "B"
     },
     {
@@ -3246,13 +3253,6 @@
      "note": "This has the OPPOSITE problem of the other Catch Thirtythree songs. Why did they stuff like a quarter of the album in one song? Has some parts I really enjoy here, like when the riff chills out for a bit and then starts to echo Is Life with different more intense notes, but the long ambient section is not my favorite. "
     },
     {
-     "id": 1795582261421.2031,
-     "text": "I am Colossus",
-     "tier": "B",
-     "img": "meshuggah-koloss",
-     "note": "Too slow for the most part, but I do like that one ascending triplet rhythm that reminds me of like a beta monstrocity. Not a big fan of the intro or first verses. The air raid siren guitar is kind of cool though."
-    },
-    {
      "id": 1795583932561.639,
      "text": "Past Tense",
      "img": "meshuggah-immutable",
@@ -3274,38 +3274,18 @@
      "note": "Really like the tempo and rhythm of this one in the first half, just don't like the high guitar going up and down as much. Solo is interesting but not top notch"
     },
     {
-     "id": 1795583490076.742,
-     "text": "Break Those Bones Whose Sinews Gave It Motion",
-     "img": "meshuggah-koloss",
-     "tier": "C",
-     "note": "Beginning note plucking is annoying. Largely slow and not super inspiring, but the solo is neat in its difference. "
-    },
-    {
-     "id": 1795583566005.2856,
-     "text": "Violent Sleep of Reason",
-     "img": "meshuggah-the-violent-sleep-of-reason"
-    },
-    {
-     "id": 1795583593522.7102,
-     "text": "Ivory Tower",
-     "img": "meshuggah-the-violent-sleep-of-reason"
-    },
-    {
-     "id": 1795583599094.248,
-     "text": "Nostrum",
-     "img": "meshuggah-the-violent-sleep-of-reason"
-    },
-    {
-     "id": 1795583610510.6206,
-     "text": "Into Decay",
-     "img": "meshuggah-the-violent-sleep-of-reason"
-    },
-    {
      "id": 1795583891361.233,
      "text": "Light the Shortening Fuse",
      "img": "meshuggah-immutable",
      "note": "Guitar tone gets washed out, not a big fan of how the melody moves in this one. I don't like how a lot of this album is a lot of \"here's the lowest note chugging for x amount of notes and then we switch to some other random notes up above,\" but this one at least feels like there is more intention behind the higher note choices. The ambient break is really nice, but I don't like that it goes back to that other pattern I mentioned. Saved a bit by the high drone guitars",
      "tier": "C"
+    },
+    {
+     "id": 1795582261421.2031,
+     "text": "I am Colossus",
+     "tier": "C",
+     "img": "meshuggah-koloss",
+     "note": "Too slow for the most part, but I do like that one ascending triplet rhythm that reminds me of like a beta monstrocity. Not a big fan of the intro or first verses. The air raid siren guitar is kind of cool though."
     },
     {
      "id": 1795582265229.7312,
@@ -3350,13 +3330,6 @@
      "note": "Very cool creeping / climbing melody, but it hits a lot better live than on the recording. Recording just feels like it's weirdly jumbled. Once that stops and it's the same wet chord, I start losing interest. The second jumpy iteration isn't as good as the first. High chords in the middle are weird. "
     },
     {
-     "id": 1795583606756.4482,
-     "text": "Our Rage Won't Die",
-     "img": "meshuggah-the-violent-sleep-of-reason",
-     "tier": "C",
-     "note": "Just feels like the same thing the whole time, shifting around a different high note until you get to the slower part. Doesn't really do anything interesting for me. Ending drone is kinda cool though "
-    },
-    {
      "id": 1796327407329.157,
      "text": "Gods of Rapture",
      "img": "meshuggah-humiliative",
@@ -3377,6 +3350,13 @@
      "img": "meshuggah-destroy-erase-improve",
      "tier": "C",
      "note": "Really like the opening riff how the chords stab at you, and the down rolling notes that follow along the drums is nice and punchy. Solo and midsection of the song are a bit weak though. There are parts I like and others I can pass on. Will definitely be cutting out that weird ending though. "
+    },
+    {
+     "id": 1795583606756.4482,
+     "text": "Our Rage Won't Die",
+     "img": "meshuggah-the-violent-sleep-of-reason",
+     "tier": "C",
+     "note": "Just feels like the same thing the whole time, shifting around a different high note until you get to the slower part. Doesn't really do anything interesting for me. The intensity is good, but it doesn't really channel anywhere. Ending drone is kinda cool though "
     },
     {
      "id": 1795583743992.4104,
@@ -3418,7 +3398,14 @@
      "text": "Behind the Sun",
      "img": "meshuggah-koloss",
      "tier": "C",
-     "note": "Too slow for the large part. I very much enjoy the second half though, especially towards the end. Just kinda got ruined by it always coming on in my car by default for some reason. "
+     "note": "Too slow for the large part, but the second half is better when it picks up speed. Just kinda got ruined by it always coming on in my car by default for some reason. "
+    },
+    {
+     "id": 1795583490076.742,
+     "text": "Break Those Bones Whose Sinews Gave It Motion",
+     "img": "meshuggah-koloss",
+     "tier": "C",
+     "note": "Beginning note plucking is annoying. Largely slow and not super inspiring because it spends most of its time in the choke ranges, but the solo is neat in its difference. "
     },
     {
      "id": 1795583647736.2063,
@@ -3499,13 +3486,6 @@
      "img": "meshuggah-koloss"
     },
     {
-     "id": 1795619513201.296,
-     "text": "Don't Speak",
-     "img": "meshuggah-rare-trax",
-     "tier": "C",
-     "note": "Guitar tone is shrill and hard to hear through, but I like the energy a good bit, the pulsating guitar. Guitar chords don't sound the best at times though, better in the car / without headphones. "
-    },
-    {
      "id": 1796439441163.035,
      "line": true,
      "label": "I am willing to still say \"I like this song\"",
@@ -3524,8 +3504,15 @@
      "text": "Do Not Look Down",
      "tier": "D",
      "img": "meshuggah-koloss",
-     "note": "Very weird vibe as a Meshuggah song. Do not enjoy it. Feels incomplete and empty. Solo also feels restrained. Stupid that they split the wording into \"Do not\" look down instead of \"Don't\" ",
+     "note": "Very weird vibe as a Meshuggah song. Do not enjoy it. Feels incomplete and empty with the shorter muted notes. Solo also feels restrained. That didn't work on the Nothing album and it works less here because the guitar tone isn't as thick and attention grabbing. Stupid that they split the wording into \"Do not\" look down instead of \"Don't\". I know that's how it is in the lyrics but it feels so unnatural. ",
      "conf": 82
+    },
+    {
+     "id": 1795583610510.6206,
+     "text": "Into Decay",
+     "img": "meshuggah-the-violent-sleep-of-reason",
+     "note": "Unique crunchy intro. I don't like how it tries to pull a \"Sublevels\" though, or how much it slows down after the intro. Some cool melody around the middle, but there is a bit too much grit.",
+     "tier": "D"
     },
     {
      "id": 1795625387292.2122,
@@ -3533,6 +3520,20 @@
      "img": "meshuggah-obzen",
      "tier": "D",
      "note": "Feels like it's all over the place rhythmically and melodically, yet also somehow repetitive. Gets boring. The solo feels like it's copying something different that doesn't fit in the song at all. I do kind of like the end though"
+    },
+    {
+     "id": 1795583566005.2856,
+     "text": "Violent Sleep of Reason",
+     "img": "meshuggah-the-violent-sleep-of-reason",
+     "tier": "D",
+     "note": "I like when I catch onto the 4/4 rhythm, but it is hard to hold onto it because the chugs keep throwing me off. The drone in this one is hard to listen to, same with the solo being very strange. The high section in the early second half is pretty cool though. The second half is when things generally get better."
+    },
+    {
+     "id": 1795583593522.7102,
+     "text": "Ivory Tower",
+     "img": "meshuggah-the-violent-sleep-of-reason",
+     "tier": "D",
+     "note": "The descending riff is not easy to get into. The glimpses where the sound gets an added thickness to it are neat, but not appealing rhythmically or melodically for at least the first third. There is a good section or two in there though. The ending has some decent heft to it"
     },
     {
      "id": 1795583654443.0781,
@@ -3557,6 +3558,13 @@
      "note": "Too slow and inharmonic with the chords at the beginning. Doesn't do anything interesting for me except for when it picks up speed. The solo is kind of a mess, but I do like when it gets to the fast zigs"
     },
     {
+     "id": 1795619513201.296,
+     "text": "Don't Speak",
+     "img": "meshuggah-rare-trax",
+     "tier": "D",
+     "note": "Guitar tone is shrill and hard to hear through, abjectly terrible chord choices, but I'm torn because I really like the rhythm and energy for how punchy it can be. If you're listening with headphones, it sounds much worse than in the car where you can't hear the notes as clearly. Feels like they leaned too far in the chaos. I like what they were going for with the solo, but it's completely washed out by the underlying riff."
+    },
+    {
      "id": 1795583761097.614,
      "text": "Terminal Illusions",
      "img": "meshuggah-destroy-erase-improve",
@@ -3572,14 +3580,6 @@
      "conf": 71
     },
     {
-     "id": 1795620158526.2034,
-     "text": "By Emptiness Abducted",
-     "img": "meshuggah-rare-trax",
-     "note": "The pumpy drum bass is unique and adds some oomph, but the melody is hard to get behind still. Sounds like it would be on Destroy Erase Improve. Odd solo.",
-     "tier": "D",
-     "conf": 74
-    },
-    {
      "id": 1795583551008.2192,
      "text": "By the Ton",
      "tier": "D",
@@ -3587,10 +3587,18 @@
      "note": "Dissonant triplet notes in the beginning do not sound good to me. Do not like chasing the guitar for this melody. Feels like it's missing something. Alternating up and down riff feels weird. The only part I like is with the drum rolls towards the end"
     },
     {
+     "id": 1795620158526.2034,
+     "text": "By Emptyness Abducted",
+     "img": "meshuggah-rare-trax",
+     "note": "The pumpy drum bass is unique and adds some oomph, but the melody is hard to get behind still. Sounds like it would be on Destroy Erase Improve. Odd solo.",
+     "tier": "D",
+     "conf": 74
+    },
+    {
      "id": 1795583846071.6584,
      "text": "Obsidian",
      "tier": "D",
-     "note": "Dragged out and repetitive. Cool sound to listen to, but hidden behind the intro and way too drawn out",
+     "note": "Dragged out and repetitive. It has a cool sound to listen to, but hidden behind the intro and way too drawn out",
      "img": "nothing"
     },
     {
@@ -3657,7 +3665,7 @@
      "text": "Sovereigns Morbidity",
      "img": "meshuggah-rare-trax",
      "tier": "F",
-     "note": "Meshullica, so weak and doesn't hold together really at all. Doesn't feel like it's following a rhythm at times. Weird vocals. Did they actually pitch down the vocals in post production to do those falloffs? Very brief moments that caught my attention, but not enough to make an enjoyable experience for me. Solo is super weird",
+     "note": "Meshullica, so weak and doesn't hold together really at all. Doesn't feel like it's following a rhythm at times. Weird vocals. Did they actually pitch down the vocals in post production to do those falloffs? Very brief moments that caught my attention, but not enough to make an enjoyable experience for me. Solo is super weird. the riff that comes after is decent",
      "conf": 84
     },
     {
@@ -3665,7 +3673,7 @@
      "text": "Debt of Nature",
      "img": "meshuggah-rare-trax",
      "tier": "F",
-     "note": "Meshullica. Vocals are weird here again. Goofy bouncy rhythm jumping around guitar notes. Bass is flitting through the guitar and drums in a weird way. Doesn't feel like the instruments are cohesive at all",
+     "note": "Meshullica. Vocals are gross and weird here again. Goofy bouncy rhythm jumping around guitar notes. Bass is flitting through the guitar and drums in a weird way. Doesn't feel like the instruments are cohesive at all. The one solo is neat, but I really don't want to listen to any other part",
      "conf": 86
     },
     {
