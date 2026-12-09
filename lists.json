@@ -306,13 +306,6 @@
      "note": "Had some pretty lovely garlic chicken and potatoes, tasted a bit like shrimp scampi. Also the best baked beans I've had, basically a chili. Ribs were flavorful but could use a bit more meat. Very fast service and nice environment. Only their bread is not good."
     },
     {
-     "id": 41,
-     "text": "Femmina Italian Grill",
-     "tier": "S",
-     "conf": 3,
-     "note": "Amazing lemony chicken, but think it was a special order. Not sure if they still have it."
-    },
-    {
      "id": 42,
      "text": "Chili's",
      "tier": "A",
@@ -521,6 +514,13 @@
      "tier": "A",
      "conf": 42,
      "note": "Tasty short rib pizza, don't remember how the other pizza was"
+    },
+    {
+     "id": 41,
+     "text": "Femmina Italian Grill",
+     "tier": "A",
+     "conf": 11,
+     "note": "Amazing lemony chicken, but think it was a special order. Not sure if they still have it. Looking more at their menu it seems like most of their options come with mushrooms so I didn't really want to go back. "
     },
     {
      "id": 72,
@@ -1430,7 +1430,7 @@
     },
     {
      "id": 24,
-     "text": "Simply Watermelon Juice",
+     "text": "Tropicana Watermelon Juice",
      "tier": "S",
      "conf": 54,
      "note": "Great drink mom used to get us"
@@ -1443,18 +1443,25 @@
      "note": "A lovely sweetness that feels great to drink, goes down smooth"
     },
     {
+     "id": 31,
+     "text": "Welch's White Grape Juice",
+     "tier": "S",
+     "conf": 66,
+     "note": "Very sweet and refreshing flavor, miss it quite a bit"
+    },
+    {
+     "id": 35,
+     "text": "Arizona Arnold Palmer",
+     "tier": "S",
+     "conf": 80,
+     "note": "Always love cracking one of these open"
+    },
+    {
      "id": 17,
      "text": "Strawberry Watermelon Frostie",
      "tier": "S",
      "conf": 95,
      "note": "Lovely sweet flavor, two S tier fruits combined. Fizz gets a bit in the way though"
-    },
-    {
-     "id": 19,
-     "text": "Red Rock Merengue Soda",
-     "tier": "S",
-     "conf": 78,
-     "note": "Quaint creamy soda that has a nice color and label"
     },
     {
      "id": 21,
@@ -1464,6 +1471,13 @@
      "note": "The fizzle and tang of mountain dew with added refreshingness"
     },
     {
+     "id": 19,
+     "text": "Red Rock Merengue Soda",
+     "tier": "S",
+     "conf": 78,
+     "note": "Quaint creamy soda that has a nice color and label"
+    },
+    {
      "id": 22,
      "text": "Strawberries & Cream Dr. Pepper",
      "tier": "S",
@@ -1471,11 +1485,25 @@
      "note": "Dr. Pepper only loses points with their other flavors, but this is still a nice flavor combo"
     },
     {
-     "id": 31,
-     "text": "Welch's White Grape Juice",
+     "id": 41,
+     "text": "Peach Snapple",
      "tier": "S",
-     "conf": 66,
-     "note": "Very sweet and refreshing flavor, miss it quite a bit"
+     "conf": 69,
+     "note": "Great peach flavor balanced by tea"
+    },
+    {
+     "id": 37,
+     "text": "Trumoo Chocolate Milk",
+     "tier": "S",
+     "conf": 77,
+     "note": "very much enjoyed getting this at cracker barrel back when it was good"
+    },
+    {
+     "id": 38,
+     "text": "Yoohoo",
+     "tier": "S",
+     "conf": 78,
+     "note": "Never had a bad experience with yoohoo honestly. It's an odd beverage, but it feels fun to drink"
     },
     {
      "id": 26,
@@ -1506,13 +1534,6 @@
      "note": "First poppi flavor I tried, enjoy the tang of the lime without it being too bad for me compared to the other drinks on the list."
     },
     {
-     "id": 35,
-     "text": "Arizona Arnold Palmer",
-     "tier": "S",
-     "conf": 80,
-     "note": "Always love cracking one of these open"
-    },
-    {
      "id": 30,
      "text": "Stewart's Root Beer",
      "tier": "S",
@@ -1527,18 +1548,16 @@
      "note": "Get these most often from trader joes, only stopped cuz I was worried about sugar. Lovely strawberry flavor"
     },
     {
-     "id": 37,
-     "text": "Trumoo Chocolate Milk",
+     "id": 36,
+     "text": "Arizona Watermelon Fruit Juice Cocktail",
      "tier": "S",
-     "conf": 77,
-     "note": "very much enjoyed getting this at cracker barrel back when it was good"
+     "conf": 70,
+     "note": "Very refreshing watermelon flavor, just prolly not great for me"
     },
     {
-     "id": 32,
-     "text": "Poland Springs Orange Sparkling Water",
-     "tier": "S",
-     "conf": 63,
-     "note": "No sugar, brings through a pleasant orange flavor without the bubbles overpowering"
+     "id": 40,
+     "text": "Glacier Cherry Gatorade",
+     "tier": "S"
     },
     {
      "id": 34,
@@ -1548,35 +1567,16 @@
      "note": "blue popsicle juice :)"
     },
     {
-     "id": 36,
-     "text": "Arizona Watermelon Fruit Juice Cocktail",
-     "tier": "S",
-     "conf": 70,
-     "note": "Very refreshing watermelon flavor, just prolly not great for me"
-    },
-    {
-     "id": 38,
-     "text": "Yoohoo",
-     "tier": "S",
-     "conf": 78,
-     "note": "Never had a bad experience with yoohoo honestly. It's an odd beverage, but it feels fun to drink"
-    },
-    {
      "id": 39,
      "text": "Orange Gatorade",
      "tier": "S"
     },
     {
-     "id": 40,
-     "text": "Glacier Cherry Gatorade",
-     "tier": "S"
-    },
-    {
-     "id": 41,
-     "text": "Peach Snapple",
+     "id": 32,
+     "text": "Poland Springs Orange Sparkling Water",
      "tier": "S",
-     "conf": 69,
-     "note": "Great peach flavor balanced by tea"
+     "conf": 63,
+     "note": "No sugar, brings through a pleasant orange flavor without the bubbles overpowering"
     },
     {
      "id": 42,
@@ -2411,6 +2411,13 @@
      "note": "Good juice box"
     },
     {
+     "id": 189,
+     "text": "Gold Peak Tea",
+     "tier": "B",
+     "conf": 45,
+     "note": "Not a bad tea. Not too strong which makes it easier to drink"
+    },
+    {
      "id": 166,
      "text": "Waterloo Melon Medley",
      "tier": "B",
@@ -2586,25 +2593,11 @@
      "note": "Got it cuz it was blue, disappointing lack of flavor"
     },
     {
-     "id": 193,
-     "text": "\"Alive\" Mushroom root beer",
+     "id": 203,
+     "text": "Trader Joes Organic Fruit Punch",
      "tier": "C",
-     "conf": 89,
-     "note": "Very unique, didn't really get any of the effects on the bottle though. Flavor takes a bit to get used to, like a strong ginger ale."
-    },
-    {
-     "id": 1796593552749.6777,
-     "text": "Honey Pop",
-     "tier": "C",
-     "conf": 76,
-     "note": "Starts off tasting like ginger ale, then finishes with the honey taste. Not a great combo, but not unpalatable. "
-    },
-    {
-     "id": 194,
-     "text": "Momo watermelon kombucha",
-     "tier": "C",
-     "conf": 76,
-     "note": "Sometimes had a kind of 'rotting' watermelon flavor to it, but I ended up getting accustomed to it the more I drank. Not one I would come back to though"
+     "conf": 45,
+     "note": "Just a whatever juicebox"
     },
     {
      "id": 204,
@@ -2612,27 +2605,6 @@
      "tier": "C",
      "conf": 85,
      "note": "Kicks you in the face with orange flavor. Sometimes I want that, but other times it stings my throat"
-    },
-    {
-     "id": 181,
-     "text": "Lemon Snapple",
-     "tier": "C",
-     "conf": 85,
-     "note": "Occasionally burns my throat. Flavor can be good though"
-    },
-    {
-     "id": 195,
-     "text": "Senorial Sangria Soda",
-     "tier": "C",
-     "conf": 72,
-     "note": "Not very sweet, has the kind of feel like you're drinking alcohol but not really"
-    },
-    {
-     "id": 196,
-     "text": "Orange Kool Aid Soda",
-     "tier": "C",
-     "conf": 26,
-     "note": "Artificial, not too bad though"
     },
     {
      "id": 197,
@@ -2648,11 +2620,39 @@
      "note": "Largely indifferent"
     },
     {
+     "id": 196,
+     "text": "Orange Kool Aid Soda",
+     "tier": "C",
+     "conf": 26,
+     "note": "Artificial, not too bad though"
+    },
+    {
+     "id": 181,
+     "text": "Lemon Snapple",
+     "tier": "C",
+     "conf": 85,
+     "note": "Occasionally burns my throat. Flavor can be good though"
+    },
+    {
+     "id": 193,
+     "text": "\"Alive\" Mushroom root beer",
+     "tier": "C",
+     "conf": 89,
+     "note": "Very unique, didn't really get any of the effects on the bottle though. Flavor takes a bit to get used to, like a strong ginger ale."
+    },
+    {
      "id": 199,
      "text": "Thumbs Up Cola",
      "tier": "C",
      "conf": 60,
      "note": "Tastes like off brand coke, which is what it is."
+    },
+    {
+     "id": 1796593552749.6777,
+     "text": "Honey Pop",
+     "tier": "C",
+     "conf": 76,
+     "note": "Starts off tasting like ginger ale, then finishes with the honey taste. Not a great combo, but not unpalatable. "
     },
     {
      "id": 202,
@@ -2662,31 +2662,30 @@
      "note": "Weird flavor you really have to slog through, but sometimes I'd get a craving for it"
     },
     {
-     "id": 189,
-     "text": "Gold Peak Tea",
+     "id": 210,
+     "text": "Dasani Water",
      "tier": "C",
-     "conf": 10,
-     "note": "Can't remember the last time I had it"
+     "note": "Somehow makes me more thirsty sometimes"
     },
     {
-     "id": 203,
-     "text": "Trader Joes Organic Fruit Punch",
+     "id": 211,
+     "text": "Smart Water",
      "tier": "C",
-     "conf": 45,
-     "note": "Just a whatever juicebox"
-    },
-    {
-     "id": 205,
-     "text": "Frooti mango",
-     "tier": "C",
-     "conf": 43,
-     "note": "Just whatever, not real strong mango flavor"
+     "conf": 65,
+     "note": "Stupid water, dumb expensive water"
     },
     {
      "id": 206,
      "text": "Cherry Ring Pop Soda",
      "tier": "C",
      "note": "Very artificial, similar to the skittles ones"
+    },
+    {
+     "id": 205,
+     "text": "Frooti mango",
+     "tier": "C",
+     "conf": 43,
+     "note": "Just whatever, not real strong mango flavor. Box itself was trash and not easy to drink from"
     },
     {
      "id": 208,
@@ -2703,24 +2702,18 @@
      "note": "Very artificial candy liquid, slightly worse than tropical"
     },
     {
+     "id": 195,
+     "text": "Senorial Sangria Soda",
+     "tier": "C",
+     "conf": 72,
+     "note": "Not very sweet, has the kind of feel like you're drinking alcohol but not really"
+    },
+    {
      "id": 201,
      "text": "Veggie Tarry Irish Sea Moss",
      "tier": "C",
      "conf": 88,
      "note": "Very interesting vanilla-y flavor, but it was just so dense. I could not finish because of how filling it was."
-    },
-    {
-     "id": 210,
-     "text": "Dasani Water",
-     "tier": "C",
-     "note": "Somehow makes me more thirsty sometimes"
-    },
-    {
-     "id": 211,
-     "text": "Smart Water",
-     "tier": "C",
-     "conf": 65,
-     "note": "Stupid water, dumb expensive water"
     },
     {
      "id": 209,
@@ -2729,25 +2722,18 @@
      "note": "Like banana laffy taffy. Kinda nasty, but not unpalatable"
     },
     {
-     "id": 212,
-     "text": "Poppi Cola",
-     "tier": "D",
-     "conf": 36,
-     "note": "Very strange, doesn't taste much like cola because of the stevia"
+     "id": 194,
+     "text": "Momo watermelon kombucha",
+     "tier": "C",
+     "conf": 76,
+     "note": "Sometimes had a kind of 'rotting' watermelon flavor to it, but I ended up getting accustomed to it the more I drank. Not one I would come back to though"
     },
     {
-     "id": 213,
-     "text": "Goya Tamarind Nectar",
-     "tier": "D",
-     "conf": 73,
-     "note": "Tasted like sesame chicken for some reason? I did still finish it, but it was very weird"
-    },
-    {
-     "id": 214,
-     "text": "Seagram's Ginger Ale",
+     "id": 219,
+     "text": "Hawaiian Punch Orange",
      "tier": "D",
      "conf": 85,
-     "note": "Way too gingery, hard to stomach"
+     "note": "Just way too much. Needs to be watered down to be enjoyable at all."
     },
     {
      "id": 218,
@@ -2757,11 +2743,18 @@
      "note": "Just way too much. Needs to be watered down to be enjoyable at all."
     },
     {
-     "id": 219,
-     "text": "Hawaiian Punch Orange",
+     "id": 212,
+     "text": "Poppi Cola",
+     "tier": "D",
+     "conf": 36,
+     "note": "Very strange, doesn't taste much like cola because of the stevia"
+    },
+    {
+     "id": 214,
+     "text": "Seagram's Ginger Ale",
      "tier": "D",
      "conf": 85,
-     "note": "Just way too much. Needs to be watered down to be enjoyable at all."
+     "note": "Way too gingery, hard to stomach"
     },
     {
      "id": 215,
@@ -2778,11 +2771,24 @@
      "note": "Liquid sweet tarts, but this time in a bad way. Didn't get anything from it energy wise, maybe just heart palpatations"
     },
     {
+     "id": 216,
+     "text": "Pure Leaf Unsweet Tea",
+     "tier": "D",
+     "note": "Gross, feels chemically, don't like the bottle"
+    },
+    {
      "id": 220,
      "text": "Trader Joes 100% Mango Juice",
      "tier": "D",
      "conf": 73,
      "note": "Oddly tasted like leftover cold pizza"
+    },
+    {
+     "id": 213,
+     "text": "Goya Tamarind Nectar",
+     "tier": "D",
+     "conf": 73,
+     "note": "Tasted like sesame chicken for some reason? I did still finish it, but it was very weird"
     },
     {
      "id": 222,
@@ -2797,12 +2803,6 @@
      "tier": "D",
      "conf": 63,
      "note": "Very strong ginger taste that was hard to get past"
-    },
-    {
-     "id": 216,
-     "text": "Pure Leaf Unsweet Tea",
-     "tier": "D",
-     "note": "Gross, feels chemically, don't like the bottle"
     },
     {
      "id": 224,
