@@ -1506,6 +1506,13 @@
      "note": "Never had a bad experience with yoohoo honestly. It's an odd beverage, but it feels fun to drink"
     },
     {
+     "id": 171,
+     "text": "Poppi Cream Soda",
+     "tier": "S",
+     "conf": 81,
+     "note": "Maintains the creaminess well, stevia flavor is nice. Feels better for me while still having a good flavor"
+    },
+    {
      "id": 26,
      "text": "Pibb Xtra",
      "tier": "S",
@@ -2437,13 +2444,6 @@
      "tier": "C",
      "conf": 61,
      "note": "The \"coke\" of lemon lime sodas. Just average"
-    },
-    {
-     "id": 171,
-     "text": "Poppi Cream Soda",
-     "tier": "C",
-     "conf": 46,
-     "note": "Okay. Stevia clashes with creaminess"
     },
     {
      "id": 169,
