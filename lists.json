@@ -45,7 +45,7 @@
      "text": "The Feed Mill Eatery",
      "tier": "SSS",
      "conf": 80,
-     "note": "Incredible cheesesteak and nachos. A bit expensive, but I love the variety. Nicky Santoro sandwich with hot pepper aioli was amazingLol"
+     "note": "Need to go there more to know for sure, but incredible cheesesteak and nachos. A bit expensive, but I love the variety. Nicky Santoro sandwich with hot pepper aioli was amazing"
     },
     {
      "id": 5,
@@ -202,18 +202,18 @@
      "note": "Need to go there more. One of the best pasta dishes ever for restaurant week, but that was just for then."
     },
     {
+     "id": 28,
+     "text": "Holy Tomato",
+     "tier": "S",
+     "conf": 83,
+     "note": "The pickle pizza is better than you remember. The regular pizzas are just okay, too tomatoey. Love the atmosphere, but a bit cramped. Those sugar donuts are PHENOMENAL. Wait time was a bit long. "
+    },
+    {
      "id": 26,
      "text": "La Galleria",
      "tier": "S",
      "conf": 92,
      "note": "Vodka rig pizza, general tso's pizza, short rib ravioli. Not all dinners are the best there, but they have some major hits"
-    },
-    {
-     "id": 28,
-     "text": "Holy Tomato",
-     "tier": "S",
-     "conf": 75,
-     "note": "Loved that one time we went. Great atmosphere, lots of tasty pizzas. I kept asking who wanted what slices to make sure I wouldn't eat all the ones that others wanted. I need that pickle pizza again. Also loved the korean wings with the garlic sauce."
     },
     {
      "id": 29,
@@ -514,6 +514,13 @@
      "tier": "A",
      "conf": 55,
      "note": "Took forever the first time, much faster the second time. The wings were crispy and tasted nice. Lemon pepper chicken sandwich w/ ranch was great. Sour patch kids chicken honestly wasn't terrible"
+    },
+    {
+     "id": 1797633855477.1296,
+     "text": "Pic III",
+     "conf": 52,
+     "tier": "A",
+     "note": "Got the pic-a-lilli's wings, which are great, but had a patty melt that was disappointing, tasted like frozen patties we get at home, and the pickles were not too flavorful. I want to go back and try other things though."
     },
     {
      "id": 71,
@@ -930,8 +937,8 @@
      "id": 129,
      "text": "Dory's Cafe",
      "tier": "C",
-     "conf": 80,
-     "note": "I like that they got Laziza and other special beverages. Shwarma was decent, if just a bit dry. There was some weird pickled thing that came with it though that tasted nasty. Their house burger with pork roll on it is decent, but towards the end there was something that tasted almost chemically. "
+     "conf": 40,
+     "note": "I like that they got Laziza. Still haven't tried this place too much so the rank may improve, but the shwarma was decent, if just a bit dry. There was some weird pickled thing that came with it though that tasted nasty."
     },
     {
      "id": 130,
@@ -1330,6 +1337,11 @@
      "note": "Lovely refreshing beverage with my favorite cherry flavor, not too tart and not too artificial. Also love the glass bottle, and I think it's better for you for being sweetened with Stevia."
     },
     {
+     "id": 1798312257945.2666,
+     "text": "Raspberry Lime Rickey (City Steaks)",
+     "tier": "SSS"
+    },
+    {
      "id": 2,
      "text": "Foco mangosteen Drink",
      "tier": "SSS",
@@ -1408,6 +1420,11 @@
      "tier": "SS",
      "conf": 45,
      "note": "Haven't had it in a while, but a beautiful mix of flavors"
+    },
+    {
+     "id": 1798312344965.1436,
+     "text": "Reading Draft Cran Raspberry Soda",
+     "tier": "SS"
     },
     {
      "id": 16,
@@ -2111,6 +2128,12 @@
      "note": "Not as good as the other ramune flavors but still good"
     },
     {
+     "id": 1798312291342.4824,
+     "text": "Reading Draft Pumpkin Spice Soda",
+     "tier": "A",
+     "note": "Nice creamy flavor, not like pumpkin at all"
+    },
+    {
      "id": 118,
      "text": "Ocean Spray White Cran Peach",
      "tier": "B",
@@ -2367,6 +2390,13 @@
      "tier": "B"
     },
     {
+     "id": 200,
+     "text": "Raspberry Laziza",
+     "tier": "B",
+     "conf": 82,
+     "note": "I still enjoy drinking this, even though there is a bit of a bitterness that comes from it being a malt beverage. The raspberry flavor helps balance it out."
+    },
+    {
      "id": 157,
      "text": "V8 Splash Red",
      "tier": "B"
@@ -2436,6 +2466,24 @@
      "tier": "B",
      "conf": 39,
      "note": "A bit strange, not too sweet"
+    },
+    {
+     "id": 1798312300702.251,
+     "text": "Reading Draft Honey Pear Soda",
+     "tier": "B",
+     "note": "More honey than pear, not very sweet"
+    },
+    {
+     "id": 1798312330001.89,
+     "text": "Peach Laziza",
+     "tier": "B",
+     "note": "Sweeter, but doesn't work as well as raspberry"
+    },
+    {
+     "id": 1798312336360.5352,
+     "text": "Pomegranate Laziza",
+     "tier": "B",
+     "note": "Like the raspberry one, but a little sweeter"
     },
     {
      "id": 168,
@@ -2569,13 +2617,6 @@
      "tier": "C",
      "conf": 63,
      "note": "Some redeeming qualities to it, but doesn't really taste like PB&J, tastes kinda dry"
-    },
-    {
-     "id": 200,
-     "text": "Raspberry Laziza",
-     "tier": "C",
-     "conf": 82,
-     "note": "I still enjoy drinking this, even though there is a bit of a bitterness that comes from it being a malt beverage. The raspberry flavor helps balance it out."
     },
     {
      "id": 190,
@@ -2784,6 +2825,12 @@
      "note": "Only makes me feel healthy, but taste is eccchhh"
     },
     {
+     "id": 1798312278857.5254,
+     "text": "Blueberry Lavender Sparkling Water (Dory's)",
+     "tier": "D",
+     "note": "Lavender flavor muddied by the blueberry. Comes off medicinal."
+    },
+    {
      "id": 221,
      "text": "Red Bull",
      "tier": "D",
@@ -2818,6 +2865,12 @@
      "note": "Gross, feels chemically, don't like the bottle"
     },
     {
+     "id": 227,
+     "line": true,
+     "label": "Did not finish because of flavor",
+     "dir": "down"
+    },
+    {
      "id": 224,
      "text": "Foco Pennywort Drink",
      "tier": "D",
@@ -2844,12 +2897,6 @@
      "tier": "D",
      "conf": 81,
      "note": "Why is it spicyyyy"
-    },
-    {
-     "id": 227,
-     "line": true,
-     "label": "Did not finish because of flavor",
-     "dir": "down"
     },
     {
      "id": 228,
